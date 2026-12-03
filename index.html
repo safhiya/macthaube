@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matcha Lab — Varian & Menu Matcha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f1410;
+      --surface: #172018;
+      --surface-2: #1f2b20;
+      --border: #2b3b2c;
+      --text: #f3f7f2;
+      --muted: #a6b8a7;
+      --matcha: #8bc34a;
+      --matcha-bright: #a5d663;
+      --cream: #f4e8c1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: radial-gradient(circle at top right, #1d2e1f, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    header {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(139, 195, 74, 0.14);
+      color: var(--matcha-bright);
+      border: 1px solid rgba(139, 195, 74, 0.35);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.15;
+    }
+
+    h1 span {
+      color: var(--matcha-bright);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-top: 0.4rem;
+      max-width: 560px;
+    }
+
+    .search-box input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.75rem 1rem;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      min-width: 240px;
+      outline: none;
+    }
+
+    .search-box input:focus {
+      border-color: var(--matcha-bright);
+    }
+
+    .controls {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0.75rem 1.5rem 1.5rem;
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: #466148;
+    }
+
+    .filter-btn.active {
+      background: var(--matcha-bright);
+      color: #101811;
+      border-color: var(--matcha-bright);
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0.5rem 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap:
